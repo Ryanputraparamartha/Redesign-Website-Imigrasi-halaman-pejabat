@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Profil Pejabat – Direktorat Jenderal Imigrasi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="profil-pejabat-imigrasi.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Kementerian Imigrasi dan Pemasyarakatan Republik Indonesia</span><span>Struktur Organisasi • Portal Resmi imigrasi.go.id</span></div></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#"><span class="logo"><img src="logo-kementerian-imigrasi-pemasyarakatan.png" alt="Logo Kementerian Imigrasi dan Pemasyarakatan"></span><span><b>DIREKTORAT JENDERAL IMIGRASI</b><small>Republik Indonesia</small></span></a>
+<nav class="menu" id="menu" aria-label="Navigasi utama"><a href="#">Beranda</a><a href="#">Layanan</a><a href="#">Informasi Publik</a><a class="on" href="#" aria-current="page">Tentang Kami</a><a href="#">Hubungi Kami</a></nav>
+<button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+</div></header>
+<section class="hero"><div class="wrap">
+<div><div class="crumb">Beranda / Tentang Kami / Profil Pejabat</div>
+<span class="eyebrow">Struktur kepemimpinan resmi</span>
+<h1>Profil Pejabat</h1>
+<p>Mengenal jajaran pimpinan tinggi madya dan pratama di lingkungan Direktorat Jenderal Imigrasi yang memimpin perumusan kebijakan, pelayanan keimigrasian, pengawasan, serta transformasi digital keimigrasian Indonesia.</p></div>
+<div class="stats"><div><b>1</b>Pimpinan Utama</div><div><b>1</b>Sekretariat Ditjen</div><div><b>8</b>Direktorat Teknis</div></div>
+</div></section>
+<section class="tools"><div class="wrap">
+<input class="search" id="q" type="search" placeholder="Cari nama pejabat atau direktorat..." aria-label="Cari pejabat">
+<div class="chips" id="chips" role="group" aria-label="Filter unit kerja"></div>
+<div class="seg" role="group" aria-label="Mode tampilan"><button id="mBagan" aria-pressed="true">Bagan</button><button id="mDaftar" aria-pressed="false">Daftar</button></div>
+</div></section>
+<main><div class="wrap" id="out"></div></main>
+<footer><div class="wrap"><div><b>Direktorat Jenderal Imigrasi</b><small>Kementerian Imigrasi dan Pemasyarakatan Republik Indonesia</small></div><div class="g">Redesain UI/UX — Terhubung dengan Imigrasi Design System<small>© 2026 Portal Resmi imigrasi.go.id</small></div></div></footer>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mname"><div class="modal">
+<div class="mh"><span id="mlvl"></span><button id="mx" aria-label="Tutup">×</button></div>
+<div class="mb"><div class="mt"><div class="av" id="mav"></div><div><small id="munit"></small><h2 id="mname"></h2><span id="mjab"></span></div></div>
+<div class="resp">Bertanggung jawab kepada:<b id="mresp"></b></div>
+<h4>Profil Singkat</h4><p id="mprof"></p>
+<h4>Tugas Pokok Unit</h4><p id="mtask"></p></div>
+<div class="mf"><button id="prev">← Pejabat Sebelumnya</button><button id="next">Pejabat Berikutnya →</button></div>
+</div></div>
+<script src="profil-pejabat-imigrasi.js"></script>
+</body>
+</html>
